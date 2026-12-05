@@ -1,0 +1,30 @@
+Samsung TV Plus build 2026-12-05 17:15 UTC
+Matt: 2690 channels in 11 regions (at ca ch de es fr gb in it kr us), 23593 programmes
+tvtv: 275 mapped channels in this lineup, 3 day(s) each (825 requests)
+tvtv: session via curl_cffi/chrome, homepage HTTP 403
+tvtv: data for 275 / 275 channels
+merge (Gracenote-only): 255 channels written from Gracenote, 0 auto-remapped, 20 left out (mapping didn't verify), 0 returned no airings
+  left out (no verified Gracenote station):
+   - Hallmark Holiday Favorites [USBD270001633]: Gracenote has only placeholder listings (e.g. 'To Be Announced')
+   - Maverick Black Cinema [USAJ3000007MT]: Samsung 'Missing You This Christmas' vs Gracenote '1960' (0% times / 0% titles agree)
+   - Home Refresh [USBC21000142T]: Samsung 'Holmes Makes It Right' vs Gracenote 'Hot Market' (0% times / 0% titles agree)
+   - America's Test Kitchen [USBA3800002KI]: Samsung 'America's Test Kitchen' vs Gracenote 'Cook's Country' (0% times / 0% titles agree)
+   - PBS Food [US13000081O]: Samsung 'Today's Gourmet' vs Gracenote 'Jacques Pépin: Cooking With Claudine' (8% times / 0% titles agree)
+   - RugbyPass TV [US1000004YJ]: Samsung 'World Rugby Nations Cup 2026' vs Gracenote 'SVNS' (33% times / 33% titles agree)
+   - SURFER TV [USBB10000058A]: Samsung 'Catorce Dias' vs Gracenote 'Channel No Longer Available' (0% times / 0% titles agree)
+   - Discovery Turbo TV [USBC3600005U9]: Samsung 'Shorty's Dream Shop' vs Gracenote 'FourWheeler' (29% times / 0% titles agree)
+   - LOL! Network [USBC1300009VM]: Samsung 'Mad Money' vs Gracenote 'Real Husbands of Hollywood' (0% times / 0% titles agree)
+   - Laff More [US3700002P0]: Samsung 'Bob Hearts Abishola' vs Gracenote 'According to Jim' (100% times / 20% titles agree)
+   - Nosey [USAJ34000022E]: Samsung 'Jerry Springer' vs Gracenote 'Channel No Longer Available' (0% times / 0% titles agree)
+   - It’s Anime [US11000020V]: Samsung 'My Hero Academia' vs Gracenote 'Trinity Seven' (0% times / 0% titles agree)
+   - Anime All day [USAJ3504502A]: Samsung 'Taking Stock x And x Taking Action' vs Gracenote 'Trinity Seven' (0% times / 0% titles agree)
+   - Love Pets [US300065DB]: Samsung 'Vet On The Hill' vs Gracenote 'Ready, Set, Pet' (11% times / 0% titles agree)
+   - WildEarth [US3800007CR]: Samsung 'Escape to Nature' vs Gracenote 'SafariLIVE Sunrise REPEAT' (20% times / 0% titles agree)
+   - ZooMoo [USBC2400019EF]: Samsung 'Counting With Paula' vs Gracenote 'Señorita Araña' (100% times / 0% titles agree)
+   - Telemundo Al Día [USBB3200016HO]: Samsung 'Juego de villanos' vs Gracenote 'En casa con Telemundo' (100% times / 20% titles agree)
+   - ViX Grandes Parejas [USBC2100012EJ]: Samsung 'En Nombre del Amor' vs Gracenote 'La mujer del Vendaval' (0% times / 0% titles agree)
+   - CJ ENM K-POP [US39000038W]: Samsung 'STREET WORLD FIGHTER ' vs Gracenote 'Stingray Today's K-Pop US' (0% times / 0% titles agree)
+   - Beach Bonfire Vibes [US14000119Q]: Samsung 'Lakeside Sunset Campfire' vs Gracenote 'Beach Bonfire' (0% times / 0% titles agree)
+wrote samsung.xml.gz (255 channels, 17152 programmes, Gracenote only)
+  hours of guide ahead — mapped   channels: median 54.9h, min 0.0h, max 59.3h  (n=275)
+  hours of guide ahead — unmapped channels: median 0.0h, min 0.0h, max 0.0h  (n=2415)
