@@ -1,0 +1,30 @@
+Samsung TV Plus build 2026-12-12 01:34 UTC
+Matt: 2705 channels in 11 regions (at ca ch de es fr gb in it kr us), 23708 programmes
+tvtv: 275 mapped channels in this lineup, 3 day(s) each (825 requests)
+tvtv: session via curl_cffi/chrome, homepage HTTP 403
+tvtv: data for 275 / 275 channels
+merge (Gracenote-only): 255 channels written from Gracenote, 0 auto-remapped, 20 left out (mapping didn't verify), 0 returned no airings
+  left out (no verified Gracenote station):
+   - Hallmark Holiday Favorites [USBD270001633]: Gracenote has only placeholder listings (e.g. 'To Be Announced')
+   - Maverick Black Cinema [USAJ3000007MT]: Samsung 'The Ex of Christmas Past' vs Gracenote 'One More Day' (0% times / 0% titles agree)
+   - Circle [USBA300035FV]: Samsung 'Cannonball' vs Gracenote 'Minnesota Clay' (0% times / 0% titles agree)
+   - Brat TV [USBC240001823]: Samsung 'Chicken Girls College Years' vs Gracenote 'Stuck' (25% times / 0% titles agree)
+   - The Martha Stewart Channel [US4500011SP]: Samsung 'Martha Bakes' vs Gracenote 'Martha Stewart Living' (0% times / 0% titles agree)
+   - PBS Food [US13000081O]: Samsung 'A Chef's Life' vs Gracenote 'Steven Raichlen's Project Fire' (0% times / 0% titles agree)
+   - Unbeaten Sports Channel [US1400008DW]: Samsung 'LIVE' vs Gracenote 'FIBA 3x3 Basketball World Tour' (50% times / 0% titles agree)
+   - Pac-12 Channel [USBA300034DB]: Samsung 'Football' vs Gracenote 'Bronco Studios' (0% times / 0% titles agree)
+   - SURFER TV [USBB10000058A]: Samsung 'Live from the Moon' vs Gracenote 'Channel No Longer Available' (0% times / 0% titles agree)
+   - Discovery Turbo TV [USBC3600005U9]: Samsung 'Roadkill' vs Gracenote 'FourWheeler' (25% times / 0% titles agree)
+   - LOL! Network [USBC1300009VM]: Samsung 'Van Wilder: Party Liaison' vs Gracenote 'Real Husbands of Hollywood' (50% times / 0% titles agree)
+   - Laff More [US3700002P0]: Samsung 'Mann & Wife' vs Gracenote 'Last Man Standing' (100% times / 8% titles agree)
+   - Nosey [USAJ34000022E]: Samsung 'Steve Wilkos' vs Gracenote 'Channel No Longer Available' (0% times / 0% titles agree)
+   - It’s Anime [US11000020V]: Samsung 'TOUGEN ANKI: Nikko Kegon Falls Arc' vs Gracenote 'Farming Life in Another World' (42% times / 0% titles agree)
+   - Anime All day [USAJ3504502A]: Samsung 'Battle in the Meadow' vs Gracenote 'Farming Life in Another World' (46% times / 0% titles agree)
+   - Love Pets [US300065DB]: Samsung 'Bondi Vet' vs Gracenote 'Lucky Dog' (50% times / 0% titles agree)
+   - Telemundo Al Día [USBB3200016HO]: Samsung 'Exatlón Estados Unidos: Arena Extrema' vs Gracenote 'Milagros de Navidad' (86% times / 29% titles agree)
+   - ViX Grandes Parejas [USBC2100012EJ]: Samsung 'En Nombre del Amor' vs Gracenote 'El color de la pasión' (14% times / 14% titles agree)
+   - CJ ENM K-POP [US39000038W]: Samsung 'STEAL HEART CLUB EP10' vs Gracenote 'Stingray Today's K-Pop US' (0% times / 0% titles agree)
+   - Beach Bonfire Vibes [US14000119Q]: Samsung 'Campfire by Beach Sunset' vs Gracenote 'Beach Bonfire' (0% times / 0% titles agree)
+wrote samsung.xml.gz (255 channels, 21585 programmes, Gracenote only)
+  hours of guide ahead — mapped   channels: median 70.6h, min 0.0h, max 76.5h  (n=275)
+  hours of guide ahead — unmapped channels: median 0.0h, min 0.0h, max 0.0h  (n=2430)
