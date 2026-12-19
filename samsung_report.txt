@@ -1,0 +1,36 @@
+Samsung TV Plus build 2026-12-19 05:19 UTC
+Matt: 2708 channels in 11 regions (at ca ch de es fr gb in it kr us), 23852 programmes
+tvtv: 275 mapped channels in this lineup, 3 day(s) each (825 requests)
+tvtv: session via curl_cffi/chrome, homepage HTTP 403
+tvtv: data for 275 / 275 channels
+merge (Gracenote-only): 249 channels written from Gracenote, 0 auto-remapped, 26 left out (mapping didn't verify), 0 returned no airings
+  left out (no verified Gracenote station):
+   - Hallmark Holiday Favorites [USBD270001633]: Gracenote has only placeholder listings (e.g. 'To Be Announced')
+   - Maverick Black Cinema [USAJ3000007MT]: Samsung 'Double Blended' vs Gracenote 'An Earl E. Christmas' (0% times / 0% titles agree)
+   - Porchlight [USBA300035FV]: Samsung 'Ramblin' Man' vs Gracenote 'The Andy Griffith Show' (0% times / 0% titles agree)
+   - Brat TV [USBC240001823]: Samsung 'Chicken Girls The Movie' vs Gracenote 'Stage Fright' (50% times / 0% titles agree)
+   - Home Refresh [USBC21000142T]: Samsung 'Farmhouse Facelift' vs Gracenote 'Renovate or Rebuild' (0% times / 0% titles agree)
+   - America's Test Kitchen [USBA3800002KI]: Samsung 'America's Test Kitchen' vs Gracenote 'Cook's Country' (8% times / 0% titles agree)
+   - PBS Food [US13000081O]: Samsung 'Essential Pépin' vs Gracenote 'Jacques Pépin: More Fast Food My Way' (0% times / 0% titles agree)
+   - The NBA Channel [US3600003R7]: Samsung 'Basketcast' vs Gracenote 'Plays of the Month' (0% times / 0% titles agree)
+   - SURFER TV [USBB10000058A]: Samsung 'L E N A' vs Gracenote 'Channel No Longer Available' (0% times / 0% titles agree)
+   - Discovery Turbo TV [USBC3600005U9]: Samsung 'Shorty's Dream Shop' vs Gracenote 'All Girls Garage' (29% times / 0% titles agree)
+   - LOL! Network [USBC1300009VM]: Samsung 'Clerks II' vs Gracenote 'Real Husbands of Hollywood' (0% times / 0% titles agree)
+   - Laff More [US3700002P0]: Samsung 'Just for Laughs Gags' vs Gracenote 'That '70s Show' (100% times / 17% titles agree)
+   - America's Got Talent [US3500006VF]: Samsung 'Best of the Best on AGT' vs Gracenote 'AGT's Standout Group Talent' (0% times / 0% titles agree)
+   - Nosey [USAJ34000022E]: Samsung 'Jerry Springer' vs Gracenote 'Channel No Longer Available' (0% times / 0% titles agree)
+   - It’s Anime [US11000020V]: Samsung 'Kill Blue' vs Gracenote 'The Eminence in Shadow' (0% times / 0% titles agree)
+   - Anime All day [USAJ3504502A]: Samsung 'JoJos Bizarre Adventure' vs Gracenote 'The Eminence in Shadow' (0% times / 0% titles agree)
+   - Love Pets [US300065DB]: Samsung 'Hope For Wildlife' vs Gracenote 'Vets Saving Pets' (14% times / 0% titles agree)
+   - ZooMoo [USBC2400019EF]: Samsung 'Jelly Jamm' vs Gracenote 'Splash and Bubbles' (100% times / 0% titles agree)
+   - Telemundo Al Día [USBB3200016HO]: Samsung 'Historias de la Virgen morena: Canción del alma' vs Gracenote 'Exatlón Estados Unidos: Arena Extrema' (71% times / 0% titles agree)
+   - Vevo Rock [USBD3000145P]: Samsung 'Alt Anthems' vs Gracenote 'Retro Rock Block' (80% times / 0% titles agree)
+   - Vevo Hip-Hop [USBC3600002EK]: Samsung 'Caribbean Vibes' vs Gracenote 'Vevo Hip-Hop Videos' (40% times / 0% titles agree)
+   - CJ ENM K-POP [US39000038W]: Samsung 'STEAL HEART CLUB EP1' vs Gracenote 'Stingray Today's K-Pop US' (0% times / 0% titles agree)
+   - Storm Vibes [US1400014N9]: Samsung 'Ambient Thunderstorms' vs Gracenote 'Deep Forest Blizzard & Soothing Winter Winds' (0% times / 0% titles agree)
+   - Rainy Day Vibes [US14000030Y]: Samsung 'Gentle Rain' vs Gracenote 'Restful Rain in Milford Sound' (0% times / 0% titles agree)
+   - Campfire Vibes [US1500002I2]: Samsung 'Campfire at Sunset' vs Gracenote 'Ambient Forest Campfire' (0% times / 0% titles agree)
+   - Cozy Vibes [US2900005NW]: Samsung 'Cozy Lakeside Fireplace With Warm Jazz' vs Gracenote 'Autumn Cabin Rainstorm Ambience & Warm Jazz' (0% times / 0% titles agree)
+wrote samsung.xml.gz (249 channels, 20108 programmes, Gracenote only)
+  hours of guide ahead — mapped   channels: median 66.9h, min 0.0h, max 71.5h  (n=275)
+  hours of guide ahead — unmapped channels: median 0.0h, min 0.0h, max 0.0h  (n=2433)
