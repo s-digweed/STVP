@@ -1,0 +1,33 @@
+Samsung TV Plus build 2026-12-26 14:56 UTC
+Matt: 2708 channels in 11 regions (at ca ch de es fr gb in it kr us), 23576 programmes
+tvtv: 275 mapped channels in this lineup, 3 day(s) each (825 requests)
+tvtv: session via curl_cffi/chrome, homepage HTTP 403
+tvtv: data for 275 / 275 channels
+merge (Gracenote-only): 252 channels written from Gracenote, 0 auto-remapped, 23 left out (mapping didn't verify), 0 returned no airings
+  left out (no verified Gracenote station):
+   - Hallmark Holiday Favorites [USBD270001633]: Gracenote has only placeholder listings (e.g. 'To Be Announced')
+   - Maverick Black Cinema [USAJ3000007MT]: Samsung 'American Girl' vs Gracenote 'A Southern Christmas' (0% times / 0% titles agree)
+   - Brat TV [USBC240001823]: Samsung 'Crown Lake' vs Gracenote 'Chicken Girls' (0% times / 0% titles agree)
+   - Home Refresh [USBC21000142T]: Samsung 'Renovate or Rebuild' vs Gracenote 'Hot Market' (0% times / 0% titles agree)
+   - The Martha Stewart Channel [US4500011SP]: Samsung 'Martha Stewart Living' vs Gracenote 'Martha Cooks' (0% times / 0% titles agree)
+   - America's Test Kitchen [USBA3800002KI]: Samsung 'Techniquely' vs Gracenote 'Julia at Home' (8% times / 0% titles agree)
+   - Unbeaten Sports Channel [US1400008DW]: Samsung 'To Be Announced' vs Gracenote 'American Association of Professional Baseball' (0% times / 0% titles agree)
+   - SURFER TV [USBB10000058A]: Samsung 'Thundercloud REDUX' vs Gracenote 'Channel No Longer Available' (0% times / 0% titles agree)
+   - Discovery Turbo TV [USBC3600005U9]: Samsung 'Iron Resurrection' vs Gracenote 'All Girls Garage' (18% times / 0% titles agree)
+   - LOL! Network [USBC1300009VM]: Samsung 'Come As You Are' vs Gracenote 'Real Husbands of Hollywood' (25% times / 0% titles agree)
+   - Laff More [US3700002P0]: Samsung 'The Beverly Hillbillies' vs Gracenote 'That '70s Show' (100% times / 36% titles agree)
+   - In Depth with Graham Bensinger [US2600024EO]: Samsung 'Rob Dyrdek' vs Gracenote 'Channel No Longer Available' (0% times / 0% titles agree)
+   - Nosey [USAJ34000022E]: Samsung 'Jerry Springer' vs Gracenote 'Channel No Longer Available' (0% times / 0% titles agree)
+   - It’s Anime [US11000020V]: Samsung 'TOUGEN ANKI: Nikko Kegon Falls Arc' vs Gracenote 'Reincarnated as a Dragon Hatchling' (8% times / 0% titles agree)
+   - Anime All day [USAJ3504502A]: Samsung 'The Dangerous Witness' vs Gracenote 'Reincarnated as a Dragon Hatchling' (8% times / 0% titles agree)
+   - Love Pets [US300065DB]: Samsung 'Hope For Wildlife' vs Gracenote 'Lucky Dog: Reunions' (57% times / 0% titles agree)
+   - ZooMoo [USBC2400019EF]: Samsung 'Christmas Specials' vs Gracenote 'Jelly Jamm' (100% times / 8% titles agree)
+   - Telemundo Al Día [USBB3200016HO]: Samsung 'Historias de la Virgen morena' vs Gracenote 'Sin senos sí hay paraíso' (75% times / 25% titles agree)
+   - CJ ENM K-POP [US39000038W]: Samsung 'Feels Like a Festival: A Cinematic Summer K-POP Playlist' vs Gracenote 'Stingray Today's K-Pop US' (0% times / 0% titles agree)
+   - Island Vibes [US1400007V6]: Samsung 'A Day In Paradise' vs Gracenote 'Flying Over Bermuda' (40% times / 0% titles agree)
+   - Rainy Day Vibes [US14000030Y]: Samsung 'Gentle Rain' vs Gracenote 'Restful Rain in Milford Sound' (0% times / 0% titles agree)
+   - Beach Bonfire Vibes [US14000119Q]: Samsung 'Campfire by Beach Sunset' vs Gracenote 'Beach Bonfire' (0% times / 0% titles agree)
+   - Campfire Vibes [US1500002I2]: Samsung 'Lakeside Campfire Calm' vs Gracenote 'Campfire at Sunset' (0% times / 0% titles agree)
+wrote samsung.xml.gz (252 channels, 17789 programmes, Gracenote only)
+  hours of guide ahead — mapped   channels: median 57.3h, min 0.0h, max 60.1h  (n=275)
+  hours of guide ahead — unmapped channels: median 0.0h, min 0.0h, max 0.0h  (n=2433)
