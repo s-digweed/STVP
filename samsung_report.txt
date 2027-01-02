@@ -1,0 +1,37 @@
+Samsung TV Plus build 2027-01-02 15:23 UTC
+Matt: 5129 channels in 30 regions (ae at au be br ca ch de dk eg es fi fr gb ie in it kr lu mx nl no nz ph pt sa se sg th us), 351271 programmes
+tvtv: 271 mapped channels in this lineup, 3 day(s) each (813 requests)
+tvtv: session via curl_cffi/chrome, homepage HTTP 403
+tvtv: data for 271 / 271 channels
+merge (Gracenote-only): 244 channels written from Gracenote, 0 auto-remapped, 27 left out (mapping didn't verify), 0 returned no airings
+  left out (no verified Gracenote station):
+   - Pac-12 Channel [USBA300034DB]: Samsung 'Football in 60 - Football in 60: 2020 Rose Bowl - Oregon vs Wisconsin' vs Gracenote 'Football Encore' (13% times / 11% titles agree)
+   - Love Pets [US300065DB]: Samsung 'Hope For Wildlife - Ester the Moose' vs Gracenote 'Lucky Dog: Reunions' (21% times / 0% titles agree)
+   - It’s Anime [US11000020V]: Samsung 'Terror in Resonance - Search & Destroy (English Dubbed)' vs Gracenote 'From Bureaucrat To Villainess: Dad's Been Reincarnated!' (15% times / 0% titles agree)
+   - PBS Food [US13000081O]: Samsung 'Jacques Pépin: Heart & Soul - Offal Good' vs Gracenote 'Jacques Pépin: More Fast Food My Way' (1% times / 0% titles agree)
+   - Rainy Day Vibes [US14000030Y]: Samsung 'Rainy Cottage' vs Gracenote 'Tropical Rain Relaxation' (12% times / 0% titles agree)
+   - Unbeaten Sports Channel [US1400008DW]: Samsung 'LIVE: Baltimore v Utica' vs Gracenote 'American Association of Professional Baseball' (25% times / 12% titles agree)
+   - Beach Bonfire Vibes [US14000119Q]: Samsung 'Lakeside Sunset Campfire' vs Gracenote 'Beach Bonfire' (12% times / 6% titles agree)
+   - Campfire Vibes [US1500002I2]: Samsung 'Lakeside Campfire Calm' vs Gracenote 'Ambient Forest Campfire' (12% times / 3% titles agree)
+   - In Depth with Graham Bensinger [US2600024EO]: Samsung 'Josh Duhamel: Outside of Hollywood' vs Gracenote 'Channel No Longer Available' (8% times / 0% titles agree)
+   - Cozy Vibes [US2900005NW]: Samsung 'Autumn Cabin Rainstorm Ambience & Warm Jazz' vs Gracenote 'Cozy Lakeside Fireplace With Warm Jazz' (9% times / 3% titles agree)
+   - WildEarth [US3800007CR]: Samsung 'SafariLIVE Sunset' vs Gracenote 'Escape to Nature' (16% times / 6% titles agree)
+   - CJ ENM K-POP [US39000038W]: Samsung 'Warning: Addictive! Boy Group Titles You Can’t Stop Playing' vs Gracenote 'Stingray Today's K-Pop US' (4% times / 0% titles agree)
+   - AFV with Alfonso Ribeiro [US4100038R9]: Samsung 'AFV - Oops Hair it is, and Freaked O' vs Gracenote 'America's Funniest Home Videos' (15% times / 0% titles agree)
+   - Emeril Lagasse Channel [US4500010B0]: Samsung 'Emeril's Table - International Soups' vs Gracenote 'Emeril Tailgates' (7% times / 4% titles agree)
+   - FailArmy [USAJ3504702A]: Samsung 'Humans VS. Everything | Humans vs Ad' vs Gracenote 'FailArmy Bad Resolutions' (24% times / 24% titles agree)
+   - Nosey [USAJ34000022E]: Samsung 'Steve Wilkos - Why Does Your Mom Hate Me?' vs Gracenote 'Channel No Longer Available' (4% times / 0% titles agree)
+   - America's Test Kitchen [USBA3800002KI]: Samsung 'Cook's Country - Grilled Lamb and Cheesecake' vs Gracenote 'Julia at Home' (18% times / 0% titles agree)
+   - SURFER TV [USBB10000058A]: Samsung 'Trouble: The Lisa Andersen Story' vs Gracenote 'Channel No Longer Available' (3% times / 0% titles agree)
+   - LOL! Network [USBC1300009VM]: Samsung '30 Nights Of Paranormal Activity With The Devil Inside The Girl With The Dragon Tattoo' vs Gracenote 'Real Husbands of Hollywood' (38% times / 0% titles agree)
+   - Home Refresh [USBC21000142T]: Samsung 'Renovate or Rebuild - House 2 A Build: From Shack to Modern Coastal' vs Gracenote 'Hot Market' (11% times / 0% titles agree)
+   - Brat TV [USBC240001823]: Samsung 'Crown Lake - Crown Lake' vs Gracenote 'Chicken Girls College Years' (8% times / 0% titles agree)
+   - ZooMoo [USBC2400019EF]: Samsung 'Leo The Wildlife Ranger S2 - Japanese Macaque / Golden Phesant' vs Gracenote 'Jelly Jamm' (100% times / 5% titles agree)
+   - Discovery Turbo TV [USBC3600005U9]: Samsung 'FourWheeler: JK Stretch Part 2' vs Gracenote 'All Girls Garage' (21% times / 1% titles agree)
+   - Vevo R&B [USBC3900009K5]: Samsung 'Soul Supreme' vs Gracenote 'Souled Out' (90% times / 10% titles agree)
+   - Hallmark Movies & More [USBD270001633]: Gracenote has only placeholder listings (e.g. 'To Be Announced')
+   - Anime All day [USAJ3504502A]: Samsung 'The Miasma of the Void, Cool Ice, Part 2' vs Gracenote 'From Bureaucrat To Villainess: Dad's Been Reincarnated!' (16% times / 0% titles agree)
+   - Maverick Black Cinema [USAJ3000007MT]: Samsung 'The Bodyguard' vs Gracenote 'Trouble' (17% times / 0% titles agree)
+wrote samsung.xml.gz (244 channels, 17170 programmes, Gracenote only)
+  hours of guide ahead — mapped   channels: median 56.8h, min 0.0h, max 61.6h  (n=271)
+  hours of guide ahead — unmapped channels: median 0.0h, min 0.0h, max 0.0h  (n=4858)
